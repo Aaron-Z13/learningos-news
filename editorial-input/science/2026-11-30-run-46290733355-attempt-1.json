@@ -1,0 +1,821 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "science_editorial_input",
+  "generatedAt": "2026-11-30T01:39:35.649982+08:00",
+  "sourceRun": {
+    "repository": "Aaron-Z13/learningos-news",
+    "workflow": "science-collector.yml",
+    "runId": 46290733355,
+    "runAttempt": 1,
+    "collectorRunId": 46290733355,
+    "collectorRunAttempt": 1
+  },
+  "collection": {
+    "date": "2026-11-30",
+    "collectedAt": "2026-11-29T17:38:35.975611+00:00",
+    "status": "complete",
+    "candidateCount": 627
+  },
+  "shortlisting": {
+    "selectedCount": 30,
+    "abstractFetchRate": 0.0,
+    "sourceErrors": [
+      "HTTP 429: {\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP address, and that budget is used up ($0 remaining; resets at midnight UTC). Use your own key instead: add ?api_key=YOUR_KEY to the URL, or send it as an \\\"Authorization: Bearer YOUR_KEY\\\" header. Keys are free and have their ",
+      "HTTP 429: {\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP address, and that budget is used up ($0 remaining; resets at midnight UTC). Use your own key instead: add ?api_key=YOUR_KEY to the URL, or send it as an \\\"Authorization: Bearer YOUR_KEY\\\" header. Keys are free and have their "
+    ],
+    "bySubject": {
+      "Physics": 8,
+      "Biology": 1,
+      "Chemistry": 7,
+      "Astronomy": 14,
+      "Computer Science": 0
+    },
+    "scoreDistribution": {
+      "4": 3,
+      "3": 27
+    }
+  },
+  "papers": [
+    {
+      "doi": "10.1103/flqh-zxzr",
+      "title": "First Measurement of the D s + → K * ( 892 ) 0 μ + ν μ Decay, Study of Dynamics and Test of Lepton Universality with D s + → K * ( 892 ) 0 ℓ + ν ℓ Decays",
+      "titleOriginal": "First Measurement of the\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msubsup>\n                        <mml:mi>D</mml:mi>\n                        <mml:mi>s</mml:mi>\n                        <mml:mo>+</mml:mo>\n                      </mml:msubsup>\n                      <mml:mo stretchy=\"false\">→</mml:mo>\n                      <mml:msup>\n                        <mml:mi>K</mml:mi>\n                        <mml:mo>*</mml:mo>\n                      </mml:msup>\n                      <mml:mo stretchy=\"false\">(</mml:mo>\n                      <mml:mn>892</mml:mn>\n                      <mml:msup>\n                        <mml:mo stretchy=\"false\">)</mml:mo>\n                        <mml:mn>0</mml:mn>\n                      </mml:msup>\n                      <mml:msup>\n                        <mml:mi>μ</mml:mi>\n                        <mml:mo>+</mml:mo>\n                      </mml:msup>\n                      <mml:msub>\n                        <mml:mi>ν</mml:mi>\n                        <mml:mi>μ</mml:mi>\n                      </mml:msub>\n                    </mml:math>\n                    Decay, Study of Dynamics and Test of Lepton Universality with\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:msubsup>\n                          <mml:mrow>\n                            <mml:mi>D</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mi>s</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>+</mml:mo>\n                          </mml:mrow>\n                        </mml:msubsup>\n                        <mml:mo stretchy=\"false\">→</mml:mo>\n                        <mml:msup>\n                          <mml:mrow>\n                            <mml:mi>K</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>*</mml:mo>\n                          </mml:mrow>\n                        </mml:msup>\n                        <mml:mo stretchy=\"false\">(</mml:mo>\n                        <mml:mn>892</mml:mn>\n                        <mml:msup>\n                          <mml:mrow>\n                            <mml:mo stretchy=\"false\">)</mml:mo>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>0</mml:mn>\n                          </mml:mrow>\n                        </mml:msup>\n                        <mml:msup>\n                          <mml:mrow>\n                            <mml:mo>ℓ</mml:mo>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>+</mml:mo>\n                          </mml:mrow>\n                        </mml:msup>\n                        <mml:msub>\n                          <mml:mrow>\n                            <mml:mi>ν</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>ℓ</mml:mo>\n                          </mml:mrow>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    Decays",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/flqh-zxzr",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 4,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：dynamics, measurement"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202661841",
+      "title": "Testing cosmological structure formation in a unified dark matter-energy model with a fast transition",
+      "titleOriginal": "Testing cosmological structure formation in a unified dark matter-energy model with a fast transition",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-23",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202661841",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 4,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model, structure"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202661457",
+      "title": "Detection and luminosity-dependent evolution of the high-energy hump in the Be/X-ray pulsar 1A 1118-61",
+      "titleOriginal": "Detection and luminosity-dependent evolution of the high-energy hump in the Be/X-ray pulsar 1A 1118-61",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-23",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202661457",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 4,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：detection, evolution"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202557842",
+      "title": "Development of a lunar ephemeris with an Earth tide model compatible with the IERS Conventions",
+      "titleOriginal": "Development of a lunar ephemeris with an Earth tide model compatible with the IERS Conventions",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-29",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202557842",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1038/s41588-026-02789-3",
+      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
+      "titleOriginal": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
+      "journal": "Nature Genetics",
+      "subject": "Biology",
+      "publicationDate": "2026-11-27",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1038/s41588-026-02789-3",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：association"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c18216",
+      "title": "Nucleotide-Resolved Conformational Analysis of Nascent RNA Chains within the Bacterial Transcription Elongation Complex by MAS-DNP Solid-State NMR",
+      "titleOriginal": "Nucleotide-Resolved\nConformational Analysis of Nascent\nRNA Chains within the Bacterial Transcription Elongation Complex by\nMAS-DNP Solid-State NMR",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-27",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c18216",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：analysis"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c14662",
+      "title": "Chemoselective On-Resin Synthesis of Imide and Thiosuccinimide Functionalized Peptides: Enabling Tunable Retro-Thia-Michael Bioconjugations",
+      "titleOriginal": "Chemoselective On-Resin\nSynthesis of Imide and Thiosuccinimide\nFunctionalized Peptides: Enabling Tunable Retro-Thia-Michael Bioconjugations",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-27",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c14662",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：synthesis"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c12919",
+      "title": "Antibody-Guided Photocatalytic Cross-Linking Enables Targeted Protein Structure Elucidation",
+      "titleOriginal": "Antibody-Guided\nPhotocatalytic Cross-Linking Enables\nTargeted Protein Structure Elucidation",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-27",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c12919",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：structure"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202662816",
+      "title": "Cross-simulator transfer with foundation-model summaries: Toward robust SKA-era reionization inference",
+      "titleOriginal": "Cross-simulator transfer with foundation-model summaries:    Toward robust SKA-era reionization inference",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-26",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202662816",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202557592",
+      "title": "Photometric classification of supernovae detected by the Zwicky Transient Facility using noise augmentation",
+      "titleOriginal": "Photometric classification of supernovae detected by the Zwicky Transient Facility using noise augmentation",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-26",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202557592",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：classification"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1038/s41557-026-02312-5",
+      "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+      "titleOriginal": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+      "journal": "Nature Chemistry",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-26",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1038/s41557-026-02312-5",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：synthesis"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c14769",
+      "title": "Revisiting the Biosynthetic Cyclization of Indole Sesquiterpene Alkaloids: Proposal of a Spiro -Indolenine Pathway and Synthesis of Prelecanindole",
+      "titleOriginal": "Revisiting the Biosynthetic\nCyclization of Indole\nSesquiterpene Alkaloids: Proposal of a\n                    <i>Spiro</i>\n                    -Indolenine\nPathway and Synthesis of Prelecanindole",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-26",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c14769",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：synthesis"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/sc1g-hj7w",
+      "title": "Conservative Binary Dynamics to Third Post-Minkowskian Order beyond General Relativity",
+      "titleOriginal": "Conservative Binary Dynamics to Third Post-Minkowskian Order beyond General Relativity",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/sc1g-hj7w",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：dynamics"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/qbss-wkz7",
+      "title": "Co-optimization of Spin Coherence and Valley Splitting in Si/SiGe Heterostructures",
+      "titleOriginal": "Co-optimization of Spin Coherence and Valley Splitting in Si/SiGe Heterostructures",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/qbss-wkz7",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：optimization"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/p9t6-8nzn",
+      "title": "Enhanced Coherence in the Periodically Driven Two-Dimensional XY Model",
+      "titleOriginal": "Enhanced Coherence in the Periodically Driven Two-Dimensional XY Model",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/p9t6-8nzn",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/p3x8-m36g",
+      "title": "Self-consistent bounds on beyond the Standard Model bosons from spectroscopy of muonic atoms with magic nuclei",
+      "titleOriginal": "Self-consistent bounds on beyond the Standard Model bosons from spectroscopy of muonic atoms with magic nuclei",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/p3x8-m36g",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/lbvb-c8m9",
+      "title": "Quantum timekeeping and the dynamics of scrambling in critical systems",
+      "titleOriginal": "Quantum timekeeping and the dynamics of scrambling in critical systems",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/lbvb-c8m9",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：dynamics"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/4x4p-6dty",
+      "title": "Machine Learning Model for the Chemistry of a Solvated Electron",
+      "titleOriginal": "Machine Learning Model for the Chemistry of a Solvated Electron",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/4x4p-6dty",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202663565",
+      "title": "ALMA detection of continuum emission from GQ Lup B",
+      "titleOriginal": "ALMA detection of continuum emission from GQ Lup B",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202663565",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：detection"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202661321",
+      "title": "Anisotropy and tracer-profile assumptions in aperture-based strong-lens dynamics. Conditional inference from supernova distance ratios and unresolved stellar kinematics",
+      "titleOriginal": "Anisotropy and tracer-profile assumptions in aperture-based strong-lens dynamics. Conditional inference from supernova distance ratios and unresolved stellar kinematics",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202661321",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：dynamics"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202661283",
+      "title": "The (un-forced) eccentricity evolution around non-spherical bodies",
+      "titleOriginal": "The (un-forced) eccentricity evolution around non-spherical bodies",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202661283",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：evolution"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202661124",
+      "title": "The spatial structure of solar magnetoconvection at scales up to 60 Mm.",
+      "titleOriginal": "The spatial structure of solar magnetoconvection at  scales up to 60 Mm.",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202661124",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：structure"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c18119",
+      "title": "Subambient Synthesis of Freestanding Monolayer Cubic ZrO2 Crystals with High Dielectric Permittivity",
+      "titleOriginal": "Subambient Synthesis\nof Freestanding Monolayer Cubic\nZrO2 Crystals with High Dielectric Permittivity",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-25",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c18119",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：synthesis"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202663781",
+      "title": "Forward model of the Gaia DR3 selection function",
+      "titleOriginal": "Forward model of the Gaia DR3 selection function",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-24",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202663781",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202662223",
+      "title": "RR Lyrae stars as distance indicators. I. Sample selection and characterisation",
+      "titleOriginal": "RR Lyrae stars as distance indicators. I. Sample selection and characterisation",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-24",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202662223",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：characterisation"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202662107",
+      "title": "AGNFormer. I: Reconstruction of active galactic nucleus spectra using a probabilistic transformer model",
+      "titleOriginal": "AGNFormer. I: Reconstruction of active galactic nucleus spectra using a probabilistic transformer model",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-24",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202662107",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：model"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202556803",
+      "title": "Time-incremented multiscale evolution (TIME): a code-independent method for time-domain 3D hydrodynamics and its application to Roche lobe overflow",
+      "titleOriginal": "Time-incremented multiscale evolution (TIME): a code-independent method for time-domain 3D hydrodynamics and its application to Roche lobe overflow",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-24",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202556803",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：evolution"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1021/jacs.6c20294",
+      "title": "Entropy Engineering Accelerates High-Temperature Oxygen Evolution Reaction Rate via Spin Manipulation",
+      "titleOriginal": "Entropy Engineering\nAccelerates High-Temperature Oxygen\nEvolution Reaction Rate via Spin Manipulation",
+      "journal": "Journal of the American Chemical Society",
+      "subject": "Chemistry",
+      "publicationDate": "2026-11-24",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1021/jacs.6c20294",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：evolution"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1103/1lwn-4x3d",
+      "title": "Diffusive Dynamics of Nonstabilizerness",
+      "titleOriginal": "Diffusive Dynamics of Nonstabilizerness",
+      "journal": "Physical Review Letters",
+      "subject": "Physics",
+      "publicationDate": "2026-11-23",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1103/1lwn-4x3d",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：dynamics"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    },
+    {
+      "doi": "10.1051/0004-6361/202662257",
+      "title": "Shock-driven evolution of a hydrogenated amorphous carbon analog: Pathways to small hydrocarbons, polycyclic aromatic hydrocarbons, and fullerenes",
+      "titleOriginal": "Shock-driven evolution of a hydrogenated amorphous carbon analog: Pathways to small hydrocarbons, polycyclic aromatic hydrocarbons, and fullerenes",
+      "journal": "Astronomy & Astrophysics",
+      "subject": "Astronomy",
+      "publicationDate": "2026-11-23",
+      "publicationDateField": "published-online",
+      "recordType": "journal-article",
+      "paperType": "original-research",
+      "url": "https://doi.org/10.1051/0004-6361/202662257",
+      "abstract": null,
+      "abstractSource": null,
+      "abstractStatus": "unavailable",
+      "priorityScore": 3,
+      "screeningConfidence": "low",
+      "screeningReasons": [
+        "记录未显示为综述或明确非研究类型",
+        "标题提供研究对象或方法线索：evolution"
+      ],
+      "questionsForFurtherReview": [
+        "摘要不可用，不能据此判断研究结论、创新性或科学意义"
+      ],
+      "abstractUsageLimitations": "摘要来自第三方元数据，仅供编辑审查；不得自动作为正式新闻全文转载。",
+      "screeningDisclaimer": "初筛分数仅用于后续审查排序，不代表研究质量、重要性或可信度。"
+    }
+  ],
+  "handoffNote": "仅供编辑审查；未生成、未发布新闻。"
+}
