@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
   "kind": "science_editorial_input_index",
-  "date": "2026-12-11",
-  "runId": 48698612600,
+  "date": "2026-12-12",
+  "runId": 48918680294,
   "runAttempt": 1,
-  "path": "editorial-input/science/2026-12-11-run-48698612600-attempt-1.json",
-  "candidateCount": 1009,
+  "path": "editorial-input/science/2026-12-12-run-48918680294-attempt-1.json",
+  "candidateCount": 1037,
   "shortlistCount": 30,
-  "abstractFetchRate": 0.92
+  "abstractFetchRate": 0.91
 }
